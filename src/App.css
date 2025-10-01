@@ -1,0 +1,17 @@
+/* src/App.css */
+
+/* Remove default Vite/React styling */
+#root {
+    max-width: none;
+}
+
+/* Ensure the output is left-aligned and simple */
+.salary-calculator-plain {
+    font-family: monospace, sans-serif; 
+    line-height: 1.5;
+}
+
+/* Align text for calculated results to mimic the image's layout */
+.calculation-results-plain p {
+    margin: 10px 0;
+}
